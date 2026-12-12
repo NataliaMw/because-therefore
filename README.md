@@ -4,6 +4,10 @@
 
 Because, Therefore is a fast multiplayer party game about causal reasoning. Players see real historical disasters or absurd chain-reaction events as scrambled cards, then race to rebuild the actual sequence of causes. Each round includes a plausible trap card: a related fact that feels causal but is not.
 
+![Rebuilding the chain: scrambled evidence on the left, empty slots on the right](docs/chain.png)
+
+![Reveal: every card snaps into the true chain with its reason](docs/reveal.png)
+
 The built-in playable rounds are:
 
 - The 1919 Boston Molasses Flood
@@ -12,26 +16,30 @@ The built-in playable rounds are:
 
 ## How To Run
 
-Requires Node.js 18+ with built-in `fetch`.
+Requires Node.js 18+ with built-in `fetch`. No install step, no dependencies.
 
 ```bash
-node server.js
+npm start
 ```
 
-Open:
+Open `http://localhost:3000` (set `PORT` to use another one).
 
-```text
-http://localhost:3000
-```
+It is not hosted anywhere: rooms live in the server's memory, so it needs a running Node process and a static site host will not do.
 
 Fast demo path:
 
-1. Run `node server.js`.
-2. Open `http://localhost:3000`.
-3. Click `Quick Play / Solo`.
-4. Place the scrambled cards into the causal chain.
-5. Leave the trap card out.
-6. Click `Submit Chain` to trigger the reveal.
+1. Click `Quick Play / Solo`.
+2. Click a card, then click the slot where it belongs.
+3. Leave the trap card out.
+4. Click `Submit Chain` to trigger the reveal.
+
+## Tests
+
+```bash
+npm test
+```
+
+Plays all three built-in rounds through the API: the true chain scores perfect, a chain with the trap card in it scores lower, and a custom topic with no key falls back to a labelled offline round.
 
 ## No-Key Behavior
 
@@ -89,3 +97,11 @@ Key decisions:
 ## Learning Goal
 
 Because, Therefore teaches causal reasoning by making players distinguish “this happened near the event” from “this caused the next step.” The reveal turns the answer into an aha-cascade: each card snaps into the true chain and explains why the link matters.
+
+## What I Would Do Next
+
+Add more built-in rounds so the offline game does not run out after three, and let a teacher write their own round without needing an API key.
+
+## Why I Made It
+
+Correlation sounds like causation at the dinner table every day. I wanted a game where you lose points for falling for it, and the points are fun to lose.

@@ -1,8 +1,4 @@
 #!/usr/bin/env node
-/**
- * Because, Therefore
- * Zero-dependency Node server. Run: node server.js
- */
 const http = require('http');
 const fs = require('fs');
 const path = require('path');

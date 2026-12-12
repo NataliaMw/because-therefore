@@ -1,0 +1,12 @@
+{
+  "name": "because-therefore",
+  "version": "1.0.0",
+  "description": "Fast multiplayer party game: rebuild the true cause-and-effect chain of a disaster from scrambled cards.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
