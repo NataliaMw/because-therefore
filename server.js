@@ -597,6 +597,11 @@ const server = http.createServer((req, res) => {
     handleAPI(req, res);
     return;
   }
+  if (req.url === '/favicon.ico') {
+    res.writeHead(204);
+    res.end();
+    return;
+  }
   serveStatic(req, res);
 });
 

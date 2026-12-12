@@ -4,7 +4,7 @@
 
 Because, Therefore is a fast multiplayer party game about causal reasoning. Players see real historical disasters or absurd chain-reaction events as scrambled cards, then race to rebuild the actual sequence of causes. Each round includes a plausible trap card: a related fact that feels causal but is not.
 
-![Rebuilding the chain: scrambled evidence on the left, empty slots on the right](docs/chain.png)
+![Rebuilding the chain: the chain is filled in order and the trap card is left in the scrambled pile](docs/chain.png)
 
 ![Reveal: every card snaps into the true chain with its reason](docs/reveal.png)
 
